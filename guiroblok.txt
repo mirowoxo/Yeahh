@@ -22,7 +22,7 @@
 			ToggleKey = Enum.KeyCode.RightShift, -- hide/show the interface
 			ModuleList = true,                   -- HUD arraylist, top-right
 			ModuleListBar = true,                -- thin theme-gradient separator
-			ModuleListGlow = true,               -- theme-coloured text/bar bloom
+			ModuleListGlow = false,               -- theme-coloured text/bar bloom
 			ModuleListBlur = true,               -- contained frosted fallback layer
 			HudFont = "GothamMedium",            -- geometric semi-bold arraylist face
 		})
